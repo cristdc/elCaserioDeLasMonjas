@@ -12,7 +12,7 @@ export default function Home() {
           fetchPriority="high"
           loading="eager"
           sizes="100vw"
-          src="/images/patio.png"
+          src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/patio.png`}
         />
         <div aria-hidden="true" className="home-hero__shade" />
         <div className="home-hero__copy content-shell">
@@ -39,7 +39,7 @@ export default function Home() {
             alt="Ingredientes frescos y coloridos preparados en cocina"
             fill
             sizes="(max-width: 760px) 100vw, 52vw"
-            src="/images/producto.png"
+            src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/producto.png`}
           />
         </div>
         <div className="home-story__copy">
@@ -58,7 +58,7 @@ export default function Home() {
       <section aria-label="Descubre El Caserío" className="home-highlights content-shell">
         <Link className="highlight-card" href="/carta">
           <span className="highlight-card__photo">
-            <Image alt="Platos servidos en una mesa" fill sizes="(max-width: 760px) 100vw, 33vw" src="/images/plato-nueva.png" />
+            <Image alt="Platos servidos en una mesa" fill sizes="(max-width: 760px) 100vw, 33vw" src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/plato-nueva.png`} />
           </span>
           <span className="highlight-card__body">
             <span className="highlight-card__title">Tapas y platos</span>
@@ -68,7 +68,7 @@ export default function Home() {
         </Link>
         <Link className="highlight-card" href="/contacto">
           <span className="highlight-card__photo">
-            <Image alt="Terraza de restaurante abierta al paisaje" fill sizes="(max-width: 760px) 100vw, 33vw" src="/images/salon.png" />
+            <Image alt="Terraza de restaurante abierta al paisaje" fill sizes="(max-width: 760px) 100vw, 33vw" src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/salon.png`} />
           </span>
           <span className="highlight-card__body">
             <span className="highlight-card__title">¿Tienes alguna duda?</span>
@@ -78,7 +78,7 @@ export default function Home() {
         </Link>
         <Link className="highlight-card" href="/sobre-nosotros">
           <span className="highlight-card__photo">
-            <Image alt="Mesa servida con platos para compartir" fill sizes="(max-width: 760px) 100vw, 33vw" src="/images/conocenos-nuevo.png" />
+            <Image alt="Mesa servida con platos para compartir" fill sizes="(max-width: 760px) 100vw, 33vw" src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/conocenos-nuevo.png`} />
           </span>
           <span className="highlight-card__body">
             <span className="highlight-card__title">Conócenos</span>

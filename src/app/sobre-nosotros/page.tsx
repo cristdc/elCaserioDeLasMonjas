@@ -43,7 +43,7 @@ export default function SobreNosotros() {
             fill
             loading="eager"
             sizes="(max-width: 760px) 100vw, 50vw"
-            src="/images/salon.png"
+            src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/salon.png`}
           />
         </div>
         <div className="story-copy">
